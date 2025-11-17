@@ -1,0 +1,68 @@
+================================================================================
+BROADSIDES PACKAGE MANAGER - CODE ANALYSIS REPORT
+================================================================================
+Generated: 2025-11-17 07:36:52
+
+SUMMARY METRICS
+--------------------------------------------------------------------------------
+Total Files:           6
+Python Files:          6
+Total Lines:           663
+  Code Lines:          168
+  Comment Lines:       443
+  Blank Lines:         52
+
+Classes:               1
+Data Models:           0
+Functions:             3
+Async Functions:       6
+API Routes:            6
+
+FEATURES
+--------------------------------------------------------------------------------
+✓ NuGet Package Manager API (v3 Protocol)
+  - Service index endpoint
+  - Package download by ID and version
+  - Package listing and search
+  - Support for Hangfire, Telerik, Radzen, Syncfusion packages
+
+✓ PyPI Package Manager API (PEP 503)
+  - Simple repository index
+  - Package file listing
+  - Package download
+  - Support for psycopg, SQLAlchemy, and other Python packages
+
+✓ Code Analysis & Reporting
+  - Automated codebase metrics collection
+  - Function and class detection
+  - Data model identification
+  - Lines of code counting
+  - Documentation generation
+
+✓ RESTful API with FastAPI
+  - Interactive API documentation (Swagger/OpenAPI)
+  - CORS support
+  - Health check endpoints
+
+FUNCTIONS
+--------------------------------------------------------------------------------
+  • main                           generate_report.py:15
+  • analyze_file                   api/analyzer.py:50
+  • generate_report                api/analyzer.py:170
+
+CLASSES
+--------------------------------------------------------------------------------
+  • CodeAnalyzer                   api/analyzer.py:16
+
+FILES ANALYZED
+--------------------------------------------------------------------------------
+  main.py                                                74 lines
+  generate_report.py                                     37 lines
+  api/__init__.py                                         1 lines
+  api/pypi.py                                           118 lines
+  api/analyzer.py                                       304 lines
+  api/nuget.py                                          129 lines
+
+================================================================================
+END OF REPORT
+================================================================================
